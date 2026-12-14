@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Iota is a dependently typed functional programming language and compiler." />
+		<meta name="theme-color" content="#1e1e2e" />
+		<title>Iota — Home</title>
+		<script>
+			document.fonts.ready.then(() => {
+				const canvas = document.createElement("canvas");
+				canvas.width = 64;
+				canvas.height = 64;
+				const ctx = canvas.getContext("2d");
+
+				ctx.fillStyle = "#1e1e2e";
+				ctx.beginPath();
+				ctx.roundRect(0, 0, 64, 64, 14);
+				ctx.fill();
+
+				ctx.fillStyle = "#cdd6f4";
+				ctx.font =
+					'600 46px "JetBrains Mono", monospace';
+				ctx.textAlign = "center";
+				ctx.textBaseline = "middle";
+				ctx.fillText("\u03B9", 32, 34);
+
+				const link =
+					document.querySelector(
+						"link[rel~='icon']",
+					) || document.createElement("link");
+				link.rel = "icon";
+				link.type = "image/png";
+				link.href = canvas.toDataURL("image/png");
+				document.head.appendChild(link);
+			});
+		</script>
+	</head>
+	<body>
+		<div id="app"></div>
+		<script type="module" src="/src/main.js"></script>
+	</body>
+</html>

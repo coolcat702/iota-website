@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Iota programming language documentation." />
+		<meta name="theme-color" content="#1e1e2e" />
+		<title>Iota — Documentation</title>
+		<script>
+			document.fonts.ready.then(() => {
+				const canvas = document.createElement("canvas");
+				canvas.width = 64;
+				canvas.height = 64;
+				const ctx = canvas.getContext("2d");
+
+				ctx.fillStyle = "#1e1e2e";
+				ctx.beginPath();
+				ctx.roundRect(0, 0, 64, 64, 14);
+				ctx.fill();
+
+				ctx.fillStyle = "#cdd6f4";
+				ctx.font =
+					'600 46px "JetBrains Mono", monospace';
+				ctx.textAlign = "center";
+				ctx.textBaseline = "middle";
+				ctx.fillText("\u03B9", 32, 34);
+
+				const link =
+					document.querySelector(
+						"link[rel~='icon']",
+					) || document.createElement("link");
+				link.rel = "icon";
+				link.type = "image/png";
+				link.href = canvas.toDataURL("image/png");
+				document.head.appendChild(link);
+			});
+		</script>
+	</head>
+
+	<body>
+		<div class="site-shell">
+			<header class="topbar">
+				<a
+					class="wordmark"
+					href="/"
+					aria-label="Iota home">
+					<h2>ιota</h2>
+				</a>
+
+				<nav
+					class="navigation"
+					aria-label="Main navigation">
+					<a href="./">Home</a>
+					<a href="./docs.html">Docs</a>
+					<a
+						href="${github}"
+						target="_blank"
+						rel="noopener noreferrer">
+						Source
+						<span class="external">↗</span>
+					</a>
+				</nav>
+			</header>
+
+			<main class="docs-layout">
+				<aside class="docs-sidebar">
+					<p class="sidebar-label">CONTENTS</p>
+					<nav
+						id="table-of-contents"
+						aria-label="Documentation contents"></nav>
+				</aside>
+
+				<article class="markdown" id="readme">
+					<p class="loading">Loading README…</p>
+				</article>
+			</main>
+		</div>
+
+		<script type="module" src="/src/docs.js"></script>
+	</body>
+</html>

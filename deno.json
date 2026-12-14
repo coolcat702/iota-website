@@ -1,0 +1,9 @@
+{
+	"nodeModulesDir": "auto",
+	"tasks": {
+		"fetch-readme": "deno run -A scripts/fetch-readme.ts",
+		"dev": "deno run -A npm:vite",
+		"build": "deno task fetch-readme && deno run -A npm:vite build",
+		"preview": "deno run -A npm:vite preview"
+	}
+}
