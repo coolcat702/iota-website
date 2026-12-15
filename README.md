@@ -34,5 +34,3 @@ deno task preview
 3. Push the project to the `main` branch.
 4. In GitHub repository settings, go to **Pages** and set the source to **GitHub Actions**.
 5. The workflow at `.github/workflows/deploy.yml` builds using Deno and publishes `dist/`.
-
-The example code snippets on the page are illustrative; confirm them against the current Iota syntax before publishing.
