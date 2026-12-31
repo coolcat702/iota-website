@@ -74,9 +74,16 @@ button:focus-visible {
 .wordmark {
 	display: flex;
 	align-items: center;
+	gap: 8px;
 	font-size: 17px;
 	font-weight: 600;
 	letter-spacing: -0.04em;
+}
+
+.brand-greg {
+	display: block;
+	width: 34px;
+	height: 34px;
 }
 
 .wordmark h2 {
@@ -98,8 +105,29 @@ button:focus-visible {
 }
 
 .intro {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 36px;
 	padding: 86px 0;
-	max-width: 760px;
+}
+
+.intro-copy {
+	min-width: 0;
+}
+
+.greg-hero {
+	display: block;
+	width: 220px;
+	height: 220px;
+	filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.35));
+	animation: greg-float 6s ease-in-out infinite;
+}
+
+.greg-caption {
+	margin: 18px 0 0;
+	color: var(--overlay0);
+	font-size: 11px;
 }
 
 .intro-description {
@@ -356,6 +384,50 @@ h2 {
 	font-size: 11px;
 }
 
+.greg-chill {
+	position: fixed;
+	right: 18px;
+	bottom: 16px;
+	z-index: 20;
+	display: block;
+	width: 84px;
+	height: 84px;
+	opacity: 0.92;
+	filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.4));
+	animation: greg-float 7s ease-in-out infinite;
+	transition: opacity 120ms ease;
+}
+
+.greg-chill:hover {
+	opacity: 1;
+}
+
+.site-footer {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 24px 100px 34px 0;
+	border-top: 1px solid var(--border);
+	color: var(--overlay0);
+	font-size: 11px;
+}
+
+.footer-greg {
+	display: block;
+	shrink: 0;
+	width: 30px;
+	height: 30px;
+}
+
+@keyframes greg-float {
+	0%, 100% {
+		transform: translateY(0) rotate(-2deg);
+	}
+	50% {
+		transform: translateY(-7px) rotate(2deg);
+	}
+}
+
 @media (max-width: 650px) {
 	.site-shell {
 		width: calc(100% - 32px);
@@ -376,7 +448,25 @@ h2 {
 	}
 
 	.intro {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 24px;
 		padding: 60px 0;
+	}
+
+	.greg-hero {
+		width: 140px;
+		height: 140px;
+	}
+
+	.greg-chill {
+		right: 10px;
+		bottom: 10px;
+		width: 54px;
+		height: 54px;
+	}
+
+	.site-footer {
+		padding-right: 64px;
 	}
 
 	.intro-description {
@@ -432,6 +522,7 @@ h2 {
 
 	* {
 		transition-duration: 0.01ms !important;
+		animation: none !important;
 	}
 }
 

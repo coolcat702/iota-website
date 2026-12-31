@@ -10,35 +10,7 @@
 			content="Iota programming language documentation." />
 		<meta name="theme-color" content="#1e1e2e" />
 		<title>Iota — Documentation</title>
-		<script>
-			document.fonts.ready.then(() => {
-				const canvas = document.createElement("canvas");
-				canvas.width = 64;
-				canvas.height = 64;
-				const ctx = canvas.getContext("2d");
-
-				ctx.fillStyle = "#1e1e2e";
-				ctx.beginPath();
-				ctx.roundRect(0, 0, 64, 64, 14);
-				ctx.fill();
-
-				ctx.fillStyle = "#cdd6f4";
-				ctx.font =
-					'600 46px "JetBrains Mono", monospace';
-				ctx.textAlign = "center";
-				ctx.textBaseline = "middle";
-				ctx.fillText("\u03B9", 32, 34);
-
-				const link =
-					document.querySelector(
-						"link[rel~='icon']",
-					) || document.createElement("link");
-				link.rel = "icon";
-				link.type = "image/png";
-				link.href = canvas.toDataURL("image/png");
-				document.head.appendChild(link);
-			});
-		</script>
+		<link rel="icon" type="image/svg+xml" href="./assets/greg.svg" />
 	</head>
 
 	<body>
@@ -48,6 +20,7 @@
 					class="wordmark"
 					href="./"
 					aria-label="Iota home">
+					<img class="brand-greg" src="./assets/greg.svg" alt="" width="34" height="34" />
 					<h2>ιota</h2>
 				</a>
 
@@ -72,13 +45,24 @@
 					<nav
 						id="table-of-contents"
 						aria-label="Documentation contents"></nav>
+					<div class="greg-sidebar">
+						<img src="./assets/greg.svg" alt="Greg, the Iota mascot, reading the docs" width="88" height="88" />
+						<p>Greg is reading along.</p>
+					</div>
 				</aside>
 
 				<article class="markdown" id="readme">
 					<p class="loading">Loading README…</p>
 				</article>
 			</main>
+
+			<footer class="footer">
+				<span>Iota documentation</span>
+				<span class="footer-greg-wrap"><img class="footer-greg" src="./assets/greg.svg" alt="" width="28" height="28" /> Greg is chilling here too.</span>
+			</footer>
 		</div>
+
+		<img class="greg-chill" src="./assets/greg.svg" alt="Greg is chilling" title="Greg is chilling" />
 
 		<script type="module" src="/src/docs.js"></script>
 	</body>

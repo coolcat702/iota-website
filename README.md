@@ -1,5 +1,11 @@
 # Iota website
 
+<p align="center">
+	<img src="public/assets/greg.svg" alt="Greg, the Iota mascot, chilling" width="140" />
+</p>
+
+Greg, the Iota mascot, lives in the favicon, the home page, and the docs.
+
 Static project site built with Deno tasks, Vite, and Tailwind CSS 4.
 
 ## Requirements

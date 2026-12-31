@@ -72,11 +72,23 @@ a:focus-visible {
 	border-bottom: 1px solid var(--border);
 }
 
+.wordmark {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
 .wordmark h2 {
 	margin: 0;
 	font-size: 24px;
 	font-weight: 600;
 	letter-spacing: -0.04em;
+}
+
+.brand-greg {
+	display: block;
+	width: 34px;
+	height: 34px;
 }
 
 .navigation {
@@ -293,14 +305,76 @@ a:focus-visible {
 	background: transparent;
 }
 
-.footer {
-	display: flex;
-	justify-content: space-between;
-	gap: 20px;
-	padding: 25px 0 35px;
+.docs-sidebar .greg-sidebar {
+	margin-top: 24px;
+	padding-top: 20px;
 	border-top: 1px solid var(--border);
 	color: var(--overlay0);
 	font-size: 11px;
+	text-align: center;
+}
+
+.greg-sidebar img {
+	display: block;
+	margin: 0 auto 8px;
+	width: 88px;
+	height: 88px;
+	animation: greg-float 6s ease-in-out infinite;
+}
+
+.greg-sidebar p {
+	margin: 0;
+}
+
+.greg-chill {
+	position: fixed;
+	right: 18px;
+	bottom: 16px;
+	z-index: 20;
+	display: block;
+	width: 84px;
+	height: 84px;
+	opacity: 0.92;
+	filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.4));
+	animation: greg-float 7s ease-in-out infinite;
+	transition: opacity 120ms ease;
+}
+
+.greg-chill:hover {
+	opacity: 1;
+}
+
+.footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	padding: 25px 100px 35px 0;
+	border-top: 1px solid var(--border);
+	color: var(--overlay0);
+	font-size: 11px;
+}
+
+.footer-greg-wrap {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.footer-greg {
+	display: block;
+	flex-shrink: 0;
+	width: 28px;
+	height: 28px;
+}
+
+@keyframes greg-float {
+	0%, 100% {
+		transform: translateY(0) rotate(-2deg);
+	}
+	50% {
+		transform: translateY(-7px) rotate(2deg);
+	}
 }
 
 .footer-symbol {
@@ -366,9 +440,18 @@ a:focus-visible {
 		font-size: 11px;
 	}
 
+	.greg-chill {
+		right: 10px;
+		bottom: 10px;
+		width: 54px;
+		height: 54px;
+	}
+
 	.footer {
 		flex-direction: column;
+		align-items: flex-start;
 		gap: 8px;
+		padding-right: 64px;
 	}
 }
 
@@ -379,5 +462,6 @@ a:focus-visible {
 
 	* {
 		transition-duration: 0.01ms !important;
+		animation: none !important;
 	}
 }

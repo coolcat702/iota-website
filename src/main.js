@@ -98,6 +98,7 @@ document.querySelector("#app").innerHTML = `
 	<div class="site-shell">
 		<header class="topbar">
 			<a class="wordmark" href="./" aria-label="Iota home">
+				<img class="brand-greg" src="./assets/greg.svg" alt="" width="34" height="34" />
 				<h2>ιota</h2>
 			</a>
 
@@ -112,16 +113,20 @@ document.querySelector("#app").innerHTML = `
 
 		<main>
 			<section class="intro">
-				<p class="intro-description">
-					Iota is a dependently typed functional language exploring programming, type theory, and compiler design.
-				</p>
+				<div class="intro-copy">
+					<p class="intro-description">
+						Iota is a dependently typed functional language exploring programming, type theory, and compiler design.
+					</p>
 
-<div class="intro-links">
-    <a class="primary-link" href="${github}" target="_blank" rel="noopener noreferrer">
-        Browse the source <span>↗</span>
-    </a>
-    <a class="text-link" href="./docs.html">Documentation →</a>
-</div>
+					<div class="intro-links">
+						<a class="primary-link" href="${github}" target="_blank" rel="noopener noreferrer">
+							Browse the source <span>↗</span>
+						</a>
+						<a class="text-link" href="./docs.html">Documentation →</a>
+					</div>
+					<p class="greg-caption">Greg, our mascot, is chilling right here.</p>
+				</div>
+				<img class="greg-hero" src="./assets/greg.svg" alt="Greg, the Iota mascot, chilling" width="220" height="220" />
 			</section>
 
 			<section class="code-section" id="example">
@@ -227,7 +232,14 @@ document.querySelector("#app").innerHTML = `
 				</div>
 			</section>
 		</main>
+
+		<footer class="site-footer">
+			<img class="footer-greg" src="./assets/greg.svg" alt="" width="30" height="30" />
+			<span>Greg is chilling in the compiler too.</span>
+		</footer>
 	</div>
+
+	<img class="greg-chill" src="./assets/greg.svg" alt="Greg is chilling" title="Greg is chilling" />
 `;
 
 const copyButton = document.querySelector("#copy-iota");
