@@ -4,9 +4,9 @@ const github = "https://github.com/coolcat702/iota";
 
 const codeExample = `module Main |=
 
-type Op = String * (Float -> Float -> Float);
+let Op : Type = String * (Float -> Float -> Float);
 
-type OpTable = List Op;
+let OpTable : Type = List Op;
 
 let add_op : Op
     = "+" * add;
@@ -23,7 +23,7 @@ let div_op : Op
 let ops : OpTable
     = [add_op, sub_op, mul_op, div_op];
 
-# The function stored under name, if the table has one.
+# The function stored under \`name\`, if the table has one.
 let find_op : OpTable -> String -> Maybe (Float -> Float -> Float)
     = @ ? List:Nil, _ -> Maybe:Nil
         ? List:Cons ((n * f) * rest), name ->
